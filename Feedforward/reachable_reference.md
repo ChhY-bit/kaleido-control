@@ -65,3 +65,6 @@ $$\begin{aligned}
 & r_{l+T|t} = r_{l|t},\quad l\in\mathbb{I}_{[0,\max\{0,N-T\}]} \end{aligned}$$
 
 - Note that exegenious target $y^e_{\cdot|t}$ only appear in the cost function insdead of the constraints, such that the recursive feasiblity can remain.
+
+## Decoupled Scheme
+

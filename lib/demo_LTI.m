@@ -9,8 +9,8 @@ T = 10;
 ifDelay = 0;
 
 % ========== 系统参数 ==========
-Ac = [1,0;0,2];
-Bc = [1;1];
+Ac = [0,1;0,0];
+Bc = [0;1];
 
 % ========== 控制参数 ==========
 Ts = 0.05;
@@ -65,7 +65,7 @@ designer.design('lqr',[],false);
 % controller = ctr.mpc_condensed;
 controller = ctr.mpc_sparse;
 controller.setProblem(A,B,N,Q,R);
-controller.setTerminal(designer.P,designer.Kt,designer.Et,designer.xt_min,designer.xt_max);
+% controller.setTerminal(designer.P,designer.Kt,designer.Et,designer.xt_min,designer.xt_max);
 controller.init;
 controller.setWarmStart(warm_start);
 controller.setLogger(logger_on);
